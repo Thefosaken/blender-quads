@@ -1,4 +1,4 @@
-# blender-clean-modeling
+# blender-quads
 
 An AI agent skill for **Blender 4.x / 5.x** that enforces pure, watertight, Subdivision-ready **all-quad topology** and **grouped, labeled, non-overlapping node trees** every time you create, rebuild, or shade a 3D model.
 
@@ -7,7 +7,7 @@ An AI agent skill for **Blender 4.x / 5.x** that enforces pure, watertight, Subd
 Install via [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add Thefosaken/blender-clean-modeling
+npx skills add Thefosaken/blender-quads
 ```
 
 ## What it enforces
@@ -33,7 +33,7 @@ npx skills add Thefosaken/blender-clean-modeling
 ## Structure
 
 ```text
-skills/blender-clean-modeling/
+skills/blender-quads/
 ├── SKILL.md                           # Core rules, Blender 5.x notes & verification gate
 ├── references/
 │   └── blender-pro-tips.md            # Modifier stack, LoopTools, UVs, decals & baking reference

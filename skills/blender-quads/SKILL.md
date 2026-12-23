@@ -1,5 +1,5 @@
 ---
-name: blender-clean-modeling
+name: blender-quads
 description: >-
   Always use this skill whenever the user asks to create, model, rebuild, or
   shade any 3D model or scene in Blender. Enforces pure watertight all-quad
